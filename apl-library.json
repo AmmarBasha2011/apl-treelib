@@ -3,7 +3,7 @@
  "package": "treelib",
  "version": "1.0.0",
  "title": "مكتبة treelib للغة APL",
- "description": "مكتبة treelib للغة APL. كلمات عربية للغة APL تلف حزمة treelib.",
+ "description": "بنية الأشجار وإدارتها بأسماء عربية: العقد والمسارات.",
  "entry": "treelib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
